@@ -58,3 +58,5 @@
 ## Очерёдность
 
 Tile geometry и blend kernels → CPU проверки → IMAGE → GPU оценка методов и seed/noise → Tiny VIDEO → документация и выпуск. Исходные методы смешивания сравниваются со SwinIR, Diffusers, MONAI, Mixture of Diffusers и 1038lab.
+
+План развития общего тайлинга для новых моделей описан в [PRD универсального апскейлера](PRD_UNIVERSAL_UPSCALER_RU.md).
